@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Что такое Постхоррор? | Тёмные Врата</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+            background-color: #0a0a0a;
+            color: #e0e0e0;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #111 0%, #2a0a0a 100%);
+            color: #c9a110;
+            padding: 20px 0;
+            border-bottom: 3px solid #8b0000;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        #branding h1 {
+            font-size: 2rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav a {
+            color: #e0e0e0;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            padding: 10px 15px;
+            border-radius: 5px;
+        }
+
+        nav a:hover, nav .current a {
+            color: #c9a110;
+            background: rgba(139, 0, 0, 0.2);
+        }
+
+        #showcase {
+            min-height: 50vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            text-align: center;
+        }
+
+        #showcase h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.8);
+        }
+
+        #showcase p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .content {
+            padding: 60px 0;
+            background: #1a1a1a;
+        }
+
+        .post {
+            background: linear-gradient(145deg, #252525, #1a1a1a);
+            padding: 40px;
+            margin-bottom: 40px;
+            border-radius: 10px;
+            border-left: 5px solid #8b0000;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .post h2 {
+            color: #c9a110;
+            margin-bottom: 20px;
+            font-size: 2rem;
+        }
+
+        .post h3 {
+            color: #c9a110;
+            margin: 25px 0 15px 0;
+            font-size: 1.5rem;
+        }
+
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            background: #252525;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .comparison-table th, .comparison-table td {
+            border: 1px solid #444;
+            padding: 15px;
+            text-align: left;
+        }
+
+        .comparison-table th {
+            background: linear-gradient(135deg, #8b0000, #a52a2a);
+            color: #fff;
+            font-weight: bold;
+        }
+
+        .comparison-table tr:nth-child(even) {
+            background-color: #2a2a2a;
+        }
+
+        .comparison-table tr:hover {
+            background-color: #333;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+
+        .feature-card {
+            background: linear-gradient(145deg, #2a2a2a, #1f1f1f);
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 4px solid #c9a110;
+        }
+
+        .feature-card h4 {
+            color: #c9a110;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        footer {
+            background: linear-gradient(135deg, #111 0%, #2a0a0a 100%);
+            color: #e0e0e0;
+            text-align: center;
+            padding: 40px 0;
+            border-top: 3px solid #8b0000;
+        }
+
+        @media (max-width: 768px) {
+            header .container {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav ul {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            #showcase h1 {
+                font-size: 2.2rem;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div id="branding">
+                <h1>Тёмные Врата</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="films.html">Фильмы</a></li>
+                    <li class="current"><a href="concept.html">Что такое Постхоррор?</a></li>
+                    <li><a href="directors.html">Режиссёры</a></li>
+                    <li><a href="history.html">История</a></li>
+                    <li><a href="roadmap.html">Roadmap</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="showcase">
+        <div class="container">
+            <h1>Что такое Постхоррор?</h1>
+            <p>Определение, особенности и философия нового жанра</p>
+        </div>
+    </section>
+
+    <section class="content">
+        <div class="container">
+            <article class="post">
+                <h2>Определение постхоррора</h2>
+                <p>Постхоррор — это направление в жанре ужасов, которое смещает фокус с шокового контента и скримеров на создание плотной, давящей атмосферы, исследование психологических травм и иррационального страха. В отличие от классического хоррора, реальность в постхорроре изначально искажена и пронизана ужасом.</p>
+
+                <p>Этот поджанр возник как реакция на коммерциализацию хоррора и представляет собой возвращение к интеллектуальным корням жанра. Постхоррор не стремится напугать зрителя внезапными прыжками или кровавыми сценами, а погружает его в состояние постоянной тревоги и экзистенциального дискомфорта.</p>
+
+                <h3>Ключевые отличия постхоррора от классического хоррора</h3>
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Аспект</th>
+                            <th>Классический хоррор</th>
+                            <th>Постхоррор</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Реальность</strong></td>
+                            <td>Обычная, привычная читателю/зрителю</td>
+                            <td>Изначально пропитана ужасом, искажена</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Герой</strong></td>
+                            <td>Понятный, похожий на зрителя человек</td>
+                            <td>Существо, обусловленное законами искажённого мира</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Источник страха</strong></td>
+                            <td>События, выходящие за рамки нормальности</td>
+                            <td>Травма, иррациональное, атмосфера</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Темп</strong></td>
+                            <td>Постепенное нарастание напряжения</td>
+                            <td>Мгновенное погружение в атмосферу ужаса</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Разрешение</strong></td>
+                            <td>Часто есть катарсис и победа над злом</td>
+                            <td>Амбивалентный финал, часто без катарсиса</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </article>
+
+            <article class="post">
+                <h2>Философская основа постхоррора</h2>
+                <p>Постхоррор часто обращается к экзистенциальным темам: одиночество, абсурд, поиск смысла в бессмысленном мире. Вместо того чтобы пугать зрителя монстрами, он заставляет задуматься о природе страха и человеческой психики.</p>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <h4>Экзистенциальный ужас</h4>
+                        <p>Исследование фундаментальных вопросов существования: смерть, одиночество, абсурд бытия. Влияние философии Камю, Сартра и Кьеркегора.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4>Психологическая глубина</h4>
+                        <p>Фокус на внутренних демонах персонажей: травмы, фобии, психические расстройства. Ужас как отражение внутреннего состояния.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4>Социальная критика</h4>
+                        <p>Использование хоррора для анализа социальных проблем: расизм, классизм, гендерное неравенство, экологические катастрофы.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4>Атмосферный подход</h4>
+                        <p>Создание ужаса через визуальную эстетику, звуковой дизайн и монтаж, а не через прямые угрозы и скример
